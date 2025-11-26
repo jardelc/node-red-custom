@@ -1,4 +1,4 @@
-FROM nodered/node-red:latest
+FROM nodered/node-red:4.1
 
 # Switch to root to install packages
 USER root
@@ -17,7 +17,8 @@ RUN npm install --no-audit --no-update-notifier --no-fund --only=production \
     node-red-dashboard \
     node-red-contrib-telegrambot \
     node-red-node-email \
-    node-red-contrib-moment
+    node-red-contrib-moment \
+    node-red-contrib-home-assistant-websocket
 
 # You can add more nodes by adding them to the list above
 # Example:
